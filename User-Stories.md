@@ -103,12 +103,16 @@ As a User, I would like to see at least basic styling on the signup and login fo
 - [ ] Sign up and Login forms have been styled appropriately. 
 
 
-Create User Story for Feature A
-Read User Story for Feature A
-Update User Story for Feature A
-Delete User Story for Feature A
+As a visitor to the site, I want to be able to create an account, via encrypted credentials to log into the site and gain access to the functionality.
 
-Create User Story for Feature B
-Read User Story for Feature B
-Update User Story for Feature B
-Delete User Story for Feature B
+After an account is created, I would like to be able to select photos.
+
+I would like to be able to add and delete photos from my own feed.
+
+I want to be able to make captions to the images in my feed, delete those captions, or edit them.
+
+I want to be able to make comments on other peoples images, remove those comments, or edit them.
+
+I want to be able to 'Love' someone else's image, and have the ability to remove that 'Love'.
+
+I want to be able to 'Laugh' at a photo, showing my joy, and remove that 'Laugh'.
