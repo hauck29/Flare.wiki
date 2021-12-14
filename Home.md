@@ -1,1 +1,1 @@
-Welcome to the Flare wiki!
+Welcome to the Flare wiki! This is a simple app created to allow uploading of photographs of birds, along with captions and comments for those photos.
