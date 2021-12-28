@@ -1,1 +1,1 @@
-<img src='https://i.imgur.com/0lifS3o.png'>
+<img src='https://i.imgur.com/DtaaRvY.png'>
